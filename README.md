@@ -140,4 +140,6 @@ manager for real accounts.
 
 ## 📄 Licencia
 
-[MIT](LICENSE).
+© 2026 CodeGurex. **Todos los derechos reservados.** Puedes descargarlo y usarlo gratis, sin
+modificarlo. No puedes modificarlo, copiarlo ni redistribuirlo sin permiso por escrito. Lee la
+[licencia completa](LICENSE).

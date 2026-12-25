@@ -1,21 +1,51 @@
-MIT License
+Gestor de Contraseñas CLI
+Copyright (c) 2026 CodeGurex (github.com/gurexdev, codegurex.com)
+Todos los derechos reservados. / All rights reserved.
 
-Copyright (c) 2026 CODEGUREX
+ESPAÑOL
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+El código, los textos, el diseño y las imágenes de Gestor de Contraseñas CLI pertenecen a su autor.
+Este programa no es de código abierto.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Puedes, gratis:
+  - Descargar Gestor de Contraseñas CLI desde su repositorio oficial de GitHub, instalarlo y
+    ejecutarlo, sin modificarlo, para aprender o para uso propio.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Sin permiso previo y por escrito del autor no puedes:
+  - Modificarlo, traducirlo ni crear obras derivadas.
+  - Copiar, publicar, redistribuir, vender, alquilar ni sublicenciar el programa o
+    cualquiera de sus partes.
+  - Presentarlo como propio ni quitar este aviso o los créditos.
+
+Que el código se pueda leer en Internet no concede ningún otro derecho. Esta licencia no
+limita lo que la ley o las condiciones de la plataforma donde se aloja ya te permitan.
+
+El programa se ofrece "tal cual", sin garantías de ningún tipo. En la medida que permita la
+ley, el autor no responde por daños derivados de su uso.
+
+Las copias publicadas antes de este cambio de licencia (25 de diciembre de 2026) salieron con
+la licencia MIT, que sigue rigiendo para ellas. Los componentes de terceros conservan sus
+propias licencias.
+
+ENGLISH
+
+The code, texts, design and images of Gestor de Contraseñas CLI belong to their author.
+This program is not open source.
+
+You may, free of charge:
+  - Download Gestor de Contraseñas CLI from its official GitHub repository, install it and
+    run it, unmodified, to learn or for your own use.
+
+Without the author's prior written permission you may not:
+  - Modify it, translate it or create derivative works.
+  - Copy, publish, redistribute, sell, rent or sublicense the program or any part of it.
+  - Present it as your own or remove this notice or the credits.
+
+Being able to read the code on the Internet grants no other right. This license does not
+limit what the law, or the terms of the platform that hosts the code, already allow you.
+
+The program is provided "as is", without warranty of any kind. To the extent permitted by
+law, the author is not liable for damages arising from its use.
+
+Copies published before this license change (25 December 2026) were released under the MIT
+License, which still governs them. Third-party components keep their own licenses.

@@ -1,0 +1,8 @@
+# Bóvedas y copias: nunca deben subirse
+/*.json
+.boveda-*
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

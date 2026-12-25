@@ -1,0 +1,14 @@
+{
+  "salt": "/IjE6q2tNJII5iITJiiJgg==",
+  "verificador": "gAAAAABrLdLL2yKA_nZj6JGMGuPjloVrFl0cgX5ocXFewCnpnK-gyMKAZ_yEs4VZEwSO1D60nhIIUXOId93bu4y2iTrDamrFYg==",
+  "entradas": {
+    "github": {
+      "usuario": "ana@example.com",
+      "contrasena": "gAAAAABrLdLLaJdlRTDbpoPCF8C0nVqLIuHyqxcMCaqsLMsuwfV6CSD1EHMAt2LQLgsNuAjcjOLpQWWVARQ1jo9zlzztdlj-Q7zi0g76dGRj7c_xdSN9I0Y="
+    },
+    "Correo": {
+      "usuario": "ana",
+      "contrasena": "gAAAAABrLdLLc1xlYU5Lzx_UjaHBYqK_k1Qdkw1f9jrGp7GztbDjVitMKrIY2fEE5RBsU7BLmTRTMHcM-kJeYBO-1oDTe6EA9iYusOZKnNDp46ZdGvri_X0="
+    }
+  }
+}
